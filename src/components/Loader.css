@@ -1,0 +1,41 @@
+.loader-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 48px 0;
+  color: #334155;
+}
+
+.loader-dots {
+  display: flex;
+  gap: 10px;
+}
+
+.loader-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #4f46e5;
+  animation: loader-bounce 0.8s infinite ease-in-out;
+}
+
+.loader-dot:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.loader-dot:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+@keyframes loader-bounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.8;
+  }
+  40% {
+    transform: translateY(-10px);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,298 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Header.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Header_headerBar__9xWf9 {
+  -webkit-backdrop-filter: blur(16px);
+          backdrop-filter: blur(16px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(249, 250, 251, 0.92) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 20px;
+  margin-bottom: 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+.Header_headerBar__9xWf9::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.05), transparent 50%);
+  pointer-events: none;
+}
+
+.Header_toolbar__uOtso {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 24px 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.Header_controls__sTcVM {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-left: 16px;
+  border-left: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+/*!*******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/FilterBar.module.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************/
+.FilterBar_filterBar__wbbNG {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+  padding: 28px 32px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.97) 0%, rgba(248, 250, 252, 0.95) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(99, 102, 241, 0.04);
+}
+
+.FilterBar_inlineFilters__rTIie {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 1 1 540px;
+}
+
+.FilterBar_filterContent__IVPbJ {
+  width: 360px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/*!**************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/NotificationCard.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************/
+.NotificationCard_cardUnread__nEoj1,
+.NotificationCard_cardRead__7OUrD {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.NotificationCard_cardUnread__nEoj1 {
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+  border-left: 5px solid #6366f1;
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  border-right: 1px solid rgba(15, 23, 42, 0.06);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1), 0 4px 16px rgba(99, 102, 241, 0.05);
+}
+
+.NotificationCard_cardRead__7OUrD {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border: 1px solid rgba(15, 23, 42, 0.04);
+  opacity: 0.88;
+}
+
+.NotificationCard_cardUnread__nEoj1:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 12px 32px rgba(99, 102, 241, 0.15), 0 8px 24px rgba(99, 102, 241, 0.08);
+  border-left-width: 6px;
+}
+
+.NotificationCard_cardRead__7OUrD:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08), 0 4px 12px rgba(15, 23, 42, 0.04);
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+}
+
+.NotificationCard_previewText__uYSwg {
+  color: rgba(15, 23, 42, 0.8);
+  min-height: 72px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  word-break: break-word;
+  line-height: 1.5;
+}
+
+.NotificationCard_badgeRow__76QZI {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/EmptyState.module.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************/
+.EmptyState_emptyRoot___wCZm {
+  padding: 48px 36px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(249, 250, 251, 0.96) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(99, 102, 241, 0.04);
+  animation: EmptyState_empty-state__3mjYR 0.5s ease-in-out;
+}
+
+@keyframes EmptyState_empty-state__3mjYR {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*!**************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/NotificationList.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************/
+.NotificationList_listGrid__wRrYe {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-gap: 24px;
+  gap: 24px;
+  animation: NotificationList_list-enter__Lyetu 0.3s ease-in-out;
+}
+
+@keyframes NotificationList_list-enter__Lyetu {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/LoadingSkeleton.module.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************/
+.LoadingSkeleton_skeletonGrid__JuR2Q {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-gap: 24px;
+  gap: 24px;
+  animation: LoadingSkeleton_fade-in__wliY8 0.4s ease-in-out;
+}
+
+@keyframes LoadingSkeleton_fade-in__wliY8 {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/ErrorState.module.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************/
+.ErrorState_errorRoot__3WZ1c {
+  width: 100%;
+  margin-top: 32px;
+  animation: ErrorState_error-enter__GsGM_ 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes ErrorState_error-enter__GsGM_ {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ErrorState_alertBox__DqAW2 {
+  border-radius: 12px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  background: linear-gradient(135deg, rgba(254, 242, 242, 0.96) 0%, rgba(253, 232, 232, 0.94) 100%);
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.1);
+}
+
+/*!***************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/NotificationsPage.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************/
+.NotificationsPage_root__09caE {
+  padding: 40px 0 80px;
+}
+
+.NotificationsPage_heroSection__mZiSf {
+  width: 100%;
+  margin-bottom: 32px;
+  padding: 32px 36px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(249, 250, 251, 0.96) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(99, 102, 241, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.NotificationsPage_heroSection__mZiSf::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -20%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.08), transparent 70%);
+  pointer-events: none;
+}
+
+.NotificationsPage_heroTitle__W6F36 {
+  margin-bottom: 12px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #6366f1 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+  z-index: 1;
+}
+
+.NotificationsPage_heroSubtitle__x_o8c {
+  max-width: 800px;
+  color: rgba(15, 23, 42, 0.75);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+
+.NotificationsPage_summaryCard__cFO_j {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 24px 32px;
+  margin-bottom: 32px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.97) 0%, rgba(248, 250, 252, 0.95) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03), 0 4px 12px rgba(99, 102, 241, 0.04);
+}
+
+.NotificationsPage_paginationWrapper__kZVEN {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  padding-bottom: 24px;
+}
+
